@@ -12,6 +12,7 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 ## 📢 News
 
+- 2026.11.25 🔥 Added **NeurIPS 2026** papers and benchmarks on learning with missing modalities.
 - 2026.10.30 🔥 We add the newly accepted methods in **EMNLP 2026**.
 - 2026.10.09 🔥 We add the newly accepted main-conference papers in **ACM MM 2026**.
 - 2026.08.19 🔥 We add the newly accepted methods in **ECCV 2026**.
@@ -63,6 +64,14 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://neurips.cc/virtual/2026/poster/151257) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/jungwon-choi/CEPA.svg?style=social&label=Star)](https://github.com/jungwon-choi/CEPA) |
+| [Magnetic Resonance Unpaired Image Translation with Pseudometric Schrödinger Bridges](https://neurips.cc/virtual/2026/poster/152653) | NeurIPS | 2026 | N/A |
+| [MolSpecFlow: Modality-Incomplete Molecular--Spectral Learning for MS/MS](https://neurips.cc/virtual/2026/poster/149866) | NeurIPS | 2026 | N/A |
+| [Prism: Harmonizing Missing Modalities via Implicit Structural Alignment on Lightweight Pulse RWKV for Multimodal Crack Segmentation](https://neurips.cc/virtual/2026/poster/150387) | NeurIPS | 2026 | N/A |
+| [Reliability-Coupled Manifold-Aware Diffusion for Missing-Modality Inference](https://neurips.cc/virtual/2026/poster/156117) | NeurIPS | 2026 | N/A |
+| [SphereFlow: Missing Modality Imputation via Geometric Transport on Hypersphere](https://neurips.cc/virtual/2026/poster/151633) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/WTHH031230/SphereFlow.svg?style=social&label=Star)](https://github.com/WTHH031230/SphereFlow) |
+| [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](https://neurips.cc/virtual/2026/poster/152539) | NeurIPS | 2026 | N/A |
+| [UGGRH: Unsupervised Generative Completion and Graph-attention Refinement for Incomplete Cross-modal Hashing](https://neurips.cc/virtual/2026/poster/154876) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/YunfeiChenMY/UGGRH.svg?style=social&label=Star)](https://github.com/YunfeiChenMY/UGGRH) |
 | [Select the Key, Then Generate the Rest: Improving Multi-Modal Learning with Limited Data Budget](https://aclanthology.org/2026.emnlp-main.683.pdf) | EMNLP | 2026 | N/A |
 | [HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data](https://aclanthology.org/2026.emnlp-main.2492.pdf) | EMNLP | 2026 | N/A |
 | [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://aclanthology.org/2026.findings-emnlp.17.pdf) | EMNLP Findings | 2026 | N/A |
@@ -116,6 +125,8 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale](https://neurips.cc/virtual/2026/poster/153008) | NeurIPS | 2026 | N/A |
+| [Single-Pass Evidence Measurement for Interpretable and Uncertainty-Aware Multimodal Face Anti-Spoofing](https://neurips.cc/virtual/2026/poster/148148) | NeurIPS | 2026 | N/A |
 | [FedTaste: Topology-Aware Structural Transfer for Multimodal Federated Learning with Missing Modalities](https://arxiv.org/abs/2607.23245) | MM | 2026 | N/A |
 | [Cross-Modal Semantic Hub Induced Pre-training for Incomplete Multimodal Graphs](https://2026.acmmm.org/site/technical-programme.html) | MM | 2026 | N/A |
 | [Progressive Representation Learning for Multimodal Sentiment Analysis with Incomplete Modalities](https://arxiv.org/abs/2603.09111) | ECCV | 2026 | N/A |
@@ -135,6 +146,9 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [FreDRec: Frequency-Decoupled Knowledge Distillation for Multimodal Recommendation in Missing Modalities Scenarios](https://neurips.cc/virtual/2026/poster/154805) | NeurIPS | 2026 | N/A |
+| [FuseAdapt: Parameter-Efficient Multimodal Fusion for Semantic Segmentation with Missing Modalities](https://neurips.cc/virtual/2026/poster/152520) | NeurIPS | 2026 | N/A |
+| [No Free Alignment: Observability-Aware Alignment for Multimodal Heterogeneous Learning](https://neurips.cc/virtual/2026/poster/153751) | NeurIPS | 2026 | N/A |
 | [Modality Disentangled Learning for Incomplete Multimodal Emotion Recognition: A Primitive Memory Distillation Perspective](https://aclanthology.org/2026.findings-emnlp.2220.pdf) | EMNLP Findings | 2026 | N/A |
 | [Compass: Degradation-Simulated Reciprocal Learning with Lightweight Needle RWKV for Multimodal Crack Segmentation under Missing Modalities](https://arxiv.org/abs/2608.03559) | MM | 2026 | [![Stars](https://img.shields.io/github/stars/Karl1109/Compass.svg?style=social&label=Star)](https://github.com/Karl1109/Compass) |
 | [Alignment-Free Multi-Modality Large-Small Model Bidirectional Collaboration with Missing Modality](https://doi.org/10.1145/3770855.3817904) | KDD | 2026 | N/A |
@@ -167,6 +181,7 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals](https://neurips.cc/virtual/2026/poster/155491) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/yuxuanweng/VCR.svg?style=social&label=Star)](https://github.com/yuxuanweng/VCR) |
 | [LEO-Fuse: A Modality- and Task-Agnostic Universal Framework for Multimodal Human Sensing](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7588.pdf) | ECCV | 2026 | N/A |
 | [Adaptive Hierarchical Representation Alliance for Multimodal Learning](https://aclanthology.org/2026.findings-emnlp.1014.pdf) | EMNLP Findings | 2026 | N/A |
 | [Residual-Guided Expert Specialization for Incomplete Multimodal Learning](https://arxiv.org/abs/2606.30355) | ECCV | 2026 | [![Stars](https://img.shields.io/github/stars/seunghub/MARS.svg?style=social&label=Star)](https://github.com/seunghub/MARS) |
@@ -186,6 +201,9 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [Alignment is Not Enough: Subset-Conditioned Boundary Compensation under Missing Modalities](https://neurips.cc/virtual/2026/poster/151551) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/Js183/SCBC.svg?style=social&label=Star)](https://github.com/Js183/SCBC) |
+| [BRACE: Bipolar Reference-Aware Calibration and Estimation for Incomplete Multimodal Learning](https://neurips.cc/virtual/2026/poster/150021) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/Js183/BRACE.svg?style=social&label=Star)](https://github.com/Js183/BRACE) |
+| [Do More Modalities Always Help? A Geometric Perspective on Missing-Modality Robustness](https://neurips.cc/virtual/2026/poster/153401) | NeurIPS | 2026 | N/A |
 | [General Incomplete Multimodal Learning via Dynamic Quality Perception](https://arxiv.org/abs/2607.06943) | ECCV | 2026 | [![Stars](https://img.shields.io/github/stars/Yu-Five/GIML.svg?style=social&label=Star)](https://github.com/Yu-Five/GIML) |
 | [Not All Modalities at Once: Dynamic Dropout and Bidirectional Fusion for Robust Multi-modal Knowledge Graph Completion](https://aclanthology.org/2026.findings-acl.890.pdf) | ACL Findings | 2026 | [![Stars](https://img.shields.io/github/stars/ferryman-ship/MDBGF.svg?style=social&label=Star)](https://github.com/ferryman-ship/MDBGF) |
 | [Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning](https://openaccess.thecvf.com/content/CVPR2026/papers/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.pdf) | CVPR | 2026 | N/A |
@@ -212,6 +230,8 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [AnyMo: Scaling Any-Modality Conditional Motion Generation with Masked Modeling](https://neurips.cc/virtual/2026/poster/153279) | NeurIPS | 2026 | N/A |
+| [Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://neurips.cc/virtual/2026/poster/149519) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/joncarter1/hypnos.svg?style=social&label=Star)](https://github.com/joncarter1/hypnos) |
 | [AOEPT: Breaking the Implicit Modality-Reduction Bottleneck in Modality Missing Prompt Tuning](https://arxiv.org/abs/2605.24816) | ICML | 2026 | [![Stars](https://img.shields.io/github/stars/Jian-Lang/AOEPT.svg?style=social&label=Star)](https://github.com/Jian-Lang/AOEPT) |
 | [SPR: A Structured Prompt Refinement Network for Modality Missing](https://icml.cc/virtual/2026/poster/64804) | ICML | 2026 | N/A |
 | [MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition](https://openreview.net/pdf?id=ZgQnIPG4uV) | ICLR | 2026 | [![Stars](https://img.shields.io/github/stars/Tree-Shu-Zhao/MoRA.svg?style=social&label=Star)](https://github.com/Tree-Shu-Zhao/MoRA) |
@@ -230,6 +250,8 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [Mixture of Probes: Learning with Privileged Modalities in Multimodal LLMs Through Probing](https://neurips.cc/virtual/2026/poster/152647) | NeurIPS | 2026 | N/A |
+| [SemMSA: Latent Semantic-Aided Robust Multimodal Sentiment Analysis with Incomplete Data](https://neurips.cc/virtual/2026/poster/149928) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/peacelwh/SemMSA.svg?style=social&label=Star)](https://github.com/peacelwh/SemMSA) |
 | [Plan the Semantics, Then Render the Signal: A Hybrid State-Space Model for Incomplete Multimodal Learning](https://aclanthology.org/2026.findings-emnlp.1563.pdf) | EMNLP Findings | 2026 | N/A |
 | [EmoMM: Benchmarking and Steering MLLM for Multimodal Emotion Recognition under Conflict and Missingness](https://aclanthology.org/2026.findings-acl.1018.pdf) | ACL Findings | 2026 | N/A |
 | [Learning Flexible Large Multimodal Models with Arbitrary Modality Combinations](https://aclanthology.org/2026.findings-acl.517.pdf) | ACL Findings | 2026 | N/A |
@@ -243,6 +265,10 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://neurips.cc/virtual/2026/poster/149519) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/joncarter1/hypnos.svg?style=social&label=Star)](https://github.com/joncarter1/hypnos) |
+| [Magnetic Resonance Unpaired Image Translation with Pseudometric Schrödinger Bridges](https://neurips.cc/virtual/2026/poster/152653) | NeurIPS | 2026 | N/A |
+| [PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale](https://neurips.cc/virtual/2026/poster/153008) | NeurIPS | 2026 | N/A |
+| [VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals](https://neurips.cc/virtual/2026/poster/155491) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/yuxuanweng/VCR.svg?style=social&label=Star)](https://github.com/yuxuanweng/VCR) |
 | [Select the Key, Then Generate the Rest: Improving Multi-Modal Learning with Limited Data Budget](https://aclanthology.org/2026.emnlp-main.683.pdf) | EMNLP | 2026 | N/A |
 | [When Clinical Notes Are Incomplete: Fusing Clinical Notes and Time Series Using Diffusion-based Models](https://aclanthology.org/2026.findings-emnlp.2416.pdf) | EMNLP Findings | 2026 | N/A |
 | [MissLDM: A Missing-aware Latent Diffusion Model for Accelerated Multi-Contrast MRI with Incomplete Modalities](https://2026.acmmm.org/site/technical-programme.html) | MM | 2026 | N/A |
@@ -269,6 +295,7 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [SemMSA: Latent Semantic-Aided Robust Multimodal Sentiment Analysis with Incomplete Data](https://neurips.cc/virtual/2026/poster/149928) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/peacelwh/SemMSA.svg?style=social&label=Star)](https://github.com/peacelwh/SemMSA) |
 | [Select the Key, Then Generate the Rest: Improving Multi-Modal Learning with Limited Data Budget](https://aclanthology.org/2026.emnlp-main.683.pdf) | EMNLP | 2026 | N/A |
 | [HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data](https://aclanthology.org/2026.emnlp-main.2492.pdf) | EMNLP | 2026 | N/A |
 | [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://aclanthology.org/2026.findings-emnlp.17.pdf) | EMNLP Findings | 2026 | N/A |
@@ -309,6 +336,13 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [AnyMo: Scaling Any-Modality Conditional Motion Generation with Masked Modeling](https://neurips.cc/virtual/2026/poster/153279) | NeurIPS | 2026 | N/A |
+| [FreDRec: Frequency-Decoupled Knowledge Distillation for Multimodal Recommendation in Missing Modalities Scenarios](https://neurips.cc/virtual/2026/poster/154805) | NeurIPS | 2026 | N/A |
+| [FuseAdapt: Parameter-Efficient Multimodal Fusion for Semantic Segmentation with Missing Modalities](https://neurips.cc/virtual/2026/poster/152520) | NeurIPS | 2026 | N/A |
+| [MolSpecFlow: Modality-Incomplete Molecular--Spectral Learning for MS/MS](https://neurips.cc/virtual/2026/poster/149866) | NeurIPS | 2026 | N/A |
+| [Prism: Harmonizing Missing Modalities via Implicit Structural Alignment on Lightweight Pulse RWKV for Multimodal Crack Segmentation](https://neurips.cc/virtual/2026/poster/150387) | NeurIPS | 2026 | N/A |
+| [Single-Pass Evidence Measurement for Interpretable and Uncertainty-Aware Multimodal Face Anti-Spoofing](https://neurips.cc/virtual/2026/poster/148148) | NeurIPS | 2026 | N/A |
+| [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](https://neurips.cc/virtual/2026/poster/152539) | NeurIPS | 2026 | N/A |
 | [LEO-Fuse: A Modality- and Task-Agnostic Universal Framework for Multimodal Human Sensing](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7588.pdf) | ECCV | 2026 | N/A |
 | [Towards Real-World Wearable Motion Reconstruction](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8232.pdf) | ECCV | 2026 | N/A |
 | [Two-Sided State-Space Models for Sequential Recommendation with Non-Random Multimodal Review Feedback](https://aclanthology.org/2026.findings-emnlp.11.pdf) | EMNLP Findings | 2026 | N/A |
@@ -333,6 +367,7 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Title | Venue | Year | Code |
 |-------|-------|------|------|
+| [LARGO: Low-Rank Hypernetwork for Handling Missing Modalities](https://neurips.cc/virtual/2026/poster/149154) | NeurIPS | 2026 | [![Stars](https://img.shields.io/github/stars/nielsvyncke/LARGO.svg?style=social&label=Star)](https://github.com/nielsvyncke/LARGO) |
 | [Causality-Based Conformal Imputation Correction with Non-Random Missing Labels](https://doi.org/10.1145/3770855.3818158) | KDD | 2026 | N/A |
 | [Coverage ≠ Exposure: Auditable Control of Same-Support Tail Failures under Multimodal Missingness](https://icml.cc/virtual/2026/poster/65812) | ICML | 2026 | N/A |
 | [ICYM2I: The illusion of multimodal informativeness under missingness](https://openreview.net/pdf?id=jC7FK8Rf4s) | ICLR | 2026 | [![Stars](https://img.shields.io/github/stars/reAIM-Lab/ICYM2I.svg?style=social&label=Star)](https://github.com/reAIM-Lab/ICYM2I) |
@@ -372,6 +407,10 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 
 | Benchmark | Modality | Description | Paper |
 |-------|-------|-------|-------|
+| MMDG-Bench | Video, audio, optical flow, vibration, and text (task-dependent) | A multimodal domain generalization suite with a dedicated missing-modality protocol across action recognition, fault diagnosis, and sentiment analysis. | [Paper](https://neurips.cc/virtual/2026/poster/139747) · [Code](https://github.com/lihongzhao99/MMDG_Benchmark) |
+| COSMIO | Simulated LSST optical and Euclid and Roman optical or near-infrared observations | An astronomical benchmark for imputing absent survey observations across instruments and wavelength bands, including rare gravitational lenses. | [Paper](https://neurips.cc/virtual/2026/poster/139351) · [Code](https://github.com/fw-ic/COSMIO) |
+| GEMS-3D | Gravity + magnetotelluric + magnetic + seismic | A synthetic geophysics benchmark for subsurface interpretation with missing-modality completion and robustness protocols. | [Paper](https://neurips.cc/virtual/2026/poster/139492) · [Code](https://github.com/Bilybill/GEMS-3D) |
+| PULSE | Optical motion capture + surface EMG + eye tracking + wearable IMU + fingertip pressure | A synchronized daily-activity dataset with missing-modality recognition and cross-modal signal reconstruction tasks. | [Paper](https://neurips.cc/virtual/2026/poster/139681) · [Data](https://huggingface.co/datasets/velvet-pine-22/PULSE) |
 | MM-IMDb | Image + text | A movie genre classification benchmark pairing posters with plot summaries. It is one of the most common image-text testbeds for incomplete multimodal classification. | [Paper](https://arxiv.org/abs/1702.01992) |
 | HateMemes | Image + text | A meme understanding benchmark where hateful intent often depends on combining image and text. It is challenging because either modality alone can be insufficient for correct prediction. | [Paper](https://proceedings.nips.cc/paper/2020/hash/1b84c4cee2b8b3d823b30e2d604b1878-Abstract.html) |
 | Food101 | Image + text | A food understanding benchmark used with paired visual and textual recipe information. It is useful for studying incomplete image-text recognition and retrieval. | [Paper](https://doi.org/10.1109/ICMEW.2015.7169757) |
