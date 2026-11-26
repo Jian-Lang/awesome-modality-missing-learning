@@ -56,8 +56,13 @@ A curated list of papers, code, and benchmarks on **Modality Missing Learning (M
 |-------|-------|------|------|
 | [Multi-modal learning with incomplete data](https://www.nature.com/articles/s41467-026-77212-w) | Nature Communications | 2026 | [Code](https://github.com/ocbe-uio/imml) · [Docs](https://imml.readthedocs.io/) |
 | [Deep Multimodal Learning with Missing Modality: A Survey](https://openreview.net/pdf?id=tc7RFcx4hT) | TMLR | 2026 | N/A |
-| [Multimodal Learning Under Imperfect Data Conditions: A Survey](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176410566.65375877) | arXiv | 2026 | N/A |
-| [Multimodal Fusion on Low-quality Data: A Comprehensive Survey](https://arxiv.org/pdf/2404.18947) | arXiv | 2024 | N/A |
+| [Multimodal fusion on low-quality data: A comprehensive survey](https://doi.org/10.1016/j.inffus.2026.104437) | Information Fusion | 2026 | N/A |
+| [Multimodal emotion recognition from complete modality to missing modality based on text, audio, and visual: A review](https://doi.org/10.1016/j.engappai.2026.114127) | Engineering Applications of Artificial Intelligence | 2026 | N/A |
+| [Multimodal Learning Under Imperfect Data Conditions: A Survey](https://doi.org/10.36227/techrxiv.176410566.65375877/v1) | TechRxiv | 2025 | N/A |
+| [A systematic literature review on incomplete multimodal learning: techniques and challenges](https://doi.org/10.1080/21642583.2025.2467083) | Systems Science & Control Engineering | 2025 | N/A |
+| [Multimodal missing data in healthcare: A comprehensive review and future directions](https://doi.org/10.1016/j.cosrev.2024.100720) | Computer Science Review | 2025 | N/A |
+| [Addressing missing modality challenges in MRI images: A comprehensive review](https://doi.org/10.26599/CVM.2025.9450399) | Computational Visual Media | 2025 | N/A |
+| [A literature survey of MR-based brain tumor segmentation with missing modalities](https://doi.org/10.1016/j.compmedimag.2022.102167) | Computerized Medical Imaging and Graphics | 2023 | N/A |
 
 <a id="reconstruction-based-methods"></a>
 ### 🧩 Reconstruction-based Methods
